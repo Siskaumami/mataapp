@@ -1,16 +1,17 @@
 {
   "version": 1,
   "repository_id": 1092441602,
-  "checkpoint_id": "onboarding",
-  "verified_at": "2026-11-19T11:53:19.556Z",
-  "foundation": "FOUNDATION_REQUIRED",
-  "actor_kind": "unknown",
-  "attribution": "UNVERIFIED",
+  "checkpoint_id": "foundation_mataapp_20261122",
+  "verified_at": "2026-11-22T11:46:56.839Z",
+  "foundation": "DOCUMENTED",
+  "actor_kind": "ai_generated",
+  "attribution": "AI_AUTHORED_CLAIM",
   "evidence": [
     {
-      "kind": "commit",
       "repository_id": 1092441602,
-      "commit": "515615e80c1e3befd7fd56d9db35690433152813"
+      "kind": "source",
+      "path": "app.py",
+      "commit": "d4ecafe5e7418b13c1aadff53d3939e3f9f306b9"
     }
   ]
 }

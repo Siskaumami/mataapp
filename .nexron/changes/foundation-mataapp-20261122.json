@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "id": "foundation-mataapp-20261122",
+  "what": "Document current project source and evidence boundaries for Nexron",
+  "why": "Generic onboarding did not capture observed repository purpose",
+  "risks": "Code and stored logs do not by themselves prove clinical validity, reliable biometric inference, operating conditions, consent or generalization. No tests or real-device trials were run for this Nexron update.",
+  "goal_impact": "Improve traceable monitoring without changing underlying implementation",
+  "actor_kind": "ai_generated",
+  "evidence": [
+    {
+      "repository_id": 1092441602,
+      "kind": "source",
+      "path": "app.py",
+      "commit": "d4ecafe5e7418b13c1aadff53d3939e3f9f306b9"
+    }
+  ],
+  "decision_id": "NXR-FOUNDATION-20261122-MATAAPP"
+}
